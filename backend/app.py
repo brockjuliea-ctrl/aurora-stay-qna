@@ -12,7 +12,7 @@ from rag_utils import retrieve, rag
 # Configuration
 # ---------------------------------------------------------
 
-EMBED_MODEL = "HarishMaths/Hotel-Policy-Embedding"
+EMBED_MODEL = "BAAI/bge-small-en-v1.5"
 VECTORSTORE_PATH = "faiss_index"
 
 
